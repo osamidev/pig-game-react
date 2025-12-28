@@ -1,70 +1,58 @@
-# Getting Started with Create React App
+# 🎲 Pig Game (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fun and interactive pig game built with **React** and **CSS**, created to practice the fundamentals of React state management, component design, and responsive layouts.
 
-## Available Scripts
+This project focuses on **clean logic**, **UI feedback**, and **responsive behavior**, especially on mobile devices in landscape mode.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Live Demo
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+👉 _(Add your deployed link here)_  
+Example: https://pig-game-react.vercel.app
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🕹️ How the Game Works
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Two players take turns rolling a dice
+- Each roll adds to the **current score**
+- Rolling a **1** resets the current score and switches the turn
+- A player can **Hold** to add the current score to their total score
+- First player to reach **100 points** wins
+- The game can be reset at any time
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Built With
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **React** (Functional Components & Hooks)
+- **CSS** (Flexbox, media queries, responsive units)
+- **JavaScript (ES6+)**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+No external UI libraries were used — everything is built from scratch.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ✨ Features
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- 🎯 Turn-based game logic
+- 🔄 Reset game functionality
+- 🎲 Dynamic dice rendering
+- 🏆 Winner detection and highlight
+- 📱 **Responsive design**
+  - Optimized for desktop, tablet, and mobile
+  - Mobile landscape support
+  - Portrait mode warning for better UX
+- 💡 Clean and readable component structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📱 Responsive Design
 
-## Learn More
+The game is designed **desktop-first**, with adaptations for smaller screens:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Scales typography and spacing on medium screens
+- Switches to full-screen layout on mobile
+- Encourages landscape orientation on phones for better gameplay
+- Buttons and controls remain accessible on all screen sizes
